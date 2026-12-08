@@ -1,0 +1,29 @@
+{
+  "name": "@aitoolcast/webhook-hmac-verifier",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT Stripe, Shopify, GitHub, and generic HMAC-SHA256 webhook signature verifier, n8n Raw Body mismatch detector, and constant-time n8n Code Node generator.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "bin": {
+    "webhook-hmac": "./bin/webhook-hmac.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/verify.test.mjs"
+  },
+  "keywords": [
+    "webhook",
+    "hmac",
+    "sha256",
+    "stripe",
+    "shopify",
+    "github",
+    "n8n",
+    "security"
+  ],
+  "license": "MIT",
+  "homepage": "https://aitoolcast.com/tools/webhook-hmac-verifier/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AIToolcast/webhook-hmac-verifier.git"
+  }
+}
